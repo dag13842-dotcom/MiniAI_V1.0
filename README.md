@@ -44,7 +44,7 @@ The exact parameter count is displayed when the model starts.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MiniAI.git
+git clone https://github.com/dag13842-dotcom/MiniAI.git
 cd MiniAI
 ```
 
@@ -103,7 +103,6 @@ MiniAI/
 ├── chat.py
 ├── dataset.txt
 ├── weights.pt
-├── weights_best.pt
 ├── requirements.txt
 ├── README.md
 └── LICENSE
@@ -125,4 +124,4 @@ See the `LICENSE` file for details.
 
 ## Author
 
-Created by YOUR_GITHUB_USERNAME.
+Created by dag13842-dotcom.
